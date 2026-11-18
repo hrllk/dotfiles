@@ -38,6 +38,10 @@ config.font = wezterm.font_with_fallback({
   "Apple Color Emoji",
 })
 config.font_size = 12
+-- Square icons widen into the next cell even when it is not a plain space.
+-- render-markdown draws custom checkbox icons as overlays, which the default
+-- (WhenFollowedBySpace) left at half the size of the built-in '[x]'.
+config.allow_square_glyphs_to_overflow_width = "Always"
 
 -- max_fps is past the default 60 for the 120Hz internal panel.
 config.front_end = "WebGpu"
