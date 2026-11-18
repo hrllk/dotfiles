@@ -34,9 +34,6 @@ local window_frame = {
 
 config.font = wezterm.font_with_fallback({
   { family = "JetBrains Mono", weight = "Medium" },
-  -- Nerd Font icons otherwise come from the built-in Mono symbols, shrunk
-  -- to one cell and smaller than a capital letter.
-  { family = "Symbols Nerd Font Mono", scale = 1.15 },
   { family = "Apple SD Gothic Neo", weight = "DemiBold" },
   "Apple Color Emoji",
 })
