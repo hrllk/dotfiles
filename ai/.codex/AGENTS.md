@@ -46,6 +46,12 @@ scripts/hooks
 - Add nested `AGENTS.md` files in subdirectories only when that area needs different instructions.
 - Keep root-level agent instructions short and durable. Move long procedures into docs or scripts.
 
+## Git Commit Messages
+
+Before writing any commit message, read and follow the shared convention:
+[`~/dotfiles/ai/git-commit-convention.md`](../git-commit-convention.md).
+It is shared by every agent (Claude Code, Codex, Hermes); edit it there, not here.
+
 ## Task Loop
 
 1. Inspect: read relevant files and recent decisions.
