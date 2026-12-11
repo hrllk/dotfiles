@@ -8,7 +8,8 @@
             "command": "/Users/hrk/.claude/skills/gstack/hosts/claude/hooks/timeline-stop-hook",
             "timeout": 5
           }
-        ]
+        ],
+        "_gstack_source": "gstack-timeline-stop"
       },
       {
         "hooks": [
@@ -30,6 +31,19 @@
             "timeout": 5
           }
         ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "_gstack_source": "gstack-destructive-guard",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/hrk/.claude/skills/gstack/hosts/claude/hooks/destructive-guard-hook",
+            "timeout": 10
+          }
+        ],
+        "matcher": "Bash|PowerShell"
       }
     ]
   },
