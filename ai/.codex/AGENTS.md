@@ -52,6 +52,15 @@ Before writing any commit message, read and follow the shared convention:
 [`~/dotfiles/ai/git-commit-convention.md`](../git-commit-convention.md).
 It is shared by every agent (Claude Code, Codex, Hermes); edit it there, not here.
 
+## Coding Behavior
+
+Before writing code, read and follow the shared coding guidelines:
+[`~/dotfiles/ai/karpathy-coding-guidelines.md`](../karpathy-coding-guidelines.md).
+They are shared by every agent (Claude Code, Codex, Hermes), and a repository's
+own rules take precedence. The file is a verbatim copy of
+<https://github.com/multica-ai/andrej-karpathy-skills>; re-sync it rather than
+editing it in place.
+
 ## Task Loop
 
 1. Inspect: read relevant files and recent decisions.
