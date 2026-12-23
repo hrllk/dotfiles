@@ -17,11 +17,3 @@ The file is a verbatim copy of
 Re-sync it rather than editing it in place; put local notes here instead.
 
 @~/dotfiles/ai/karpathy-coding-guidelines.md
-
-## Korean Language & Writing
-
-Follow the shared Korean language and writing guidelines below, used by every agent.
-
-Edit them at `~/dotfiles/ai/korean-writing-guidelines.md`, not here.
-
-@~/dotfiles/ai/korean-writing-guidelines.md

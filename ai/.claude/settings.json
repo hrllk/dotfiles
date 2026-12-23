@@ -8,8 +8,7 @@
             "command": "/Users/hrk/.claude/skills/gstack/hosts/claude/hooks/timeline-stop-hook",
             "timeout": 5
           }
-        ],
-        "_gstack_source": "gstack-timeline-stop"
+        ]
       },
       {
         "hooks": [
@@ -35,17 +34,24 @@
     ],
     "PreToolUse": [
       {
-        "_gstack_source": "gstack-destructive-guard",
+        "matcher": "Bash|PowerShell",
         "hooks": [
           {
             "type": "command",
             "command": "/Users/hrk/.claude/skills/gstack/hosts/claude/hooks/destructive-guard-hook",
             "timeout": 10
           }
-        ],
-        "matcher": "Bash|PowerShell"
+        ]
       }
     ]
+  },
+  "extraKnownMarketplaces": {
+    "fluent-korean": {
+      "source": {
+        "source": "github",
+        "repo": "snflkd/fluent-korean"
+      }
+    }
   },
   "tui": "default",
   "theme": "dark",
@@ -83,5 +89,8 @@
       "**Org-specific CLIs**: task-master / tm (backlog tool, claude-code provider, no API key needed except --research)",
       "**routine under /Users/hrk/task/sources/personal/resale/ prefix**: kubectl against namespace resale (and context-catalog, context-order) is routine for this project"
     ]
+  },
+  "enabledPlugins": {
+    "fluent-korean@fluent-korean": true
   }
 }
