@@ -45,6 +45,9 @@
       }
     ]
   },
+  "enabledPlugins": {
+    "fluent-korean@fluent-korean": true
+  },
   "extraKnownMarketplaces": {
     "fluent-korean": {
       "source": {
@@ -89,8 +92,5 @@
       "**Org-specific CLIs**: task-master / tm (backlog tool, claude-code provider, no API key needed except --research)",
       "**routine under /Users/hrk/task/sources/personal/resale/ prefix**: kubectl against namespace resale (and context-catalog, context-order) is routine for this project"
     ]
-  },
-  "enabledPlugins": {
-    "fluent-korean@fluent-korean": true
   }
 }
