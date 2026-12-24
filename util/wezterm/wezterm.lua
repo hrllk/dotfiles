@@ -12,6 +12,7 @@ local sonokai = {
   bg3 = "#393E53",
   red = "#FB617E",
   orange = "#F89860",
+  brown = "#6B4226",
   yellow = "#EDC763",
   green = "#9ED06C",
   blue = "#6DCAE8",
@@ -26,10 +27,10 @@ local window_frame = {
   border_right_width = "0.25cell",
   border_top_height = "0.125cell",
   border_bottom_height = "0.125cell",
-  border_left_color = sonokai.orange,
-  border_right_color = sonokai.orange,
-  border_top_color = sonokai.orange,
-  border_bottom_color = sonokai.orange,
+  border_left_color = sonokai.brown,
+  border_right_color = sonokai.brown,
+  border_top_color = sonokai.brown,
+  border_bottom_color = sonokai.brown,
 }
 
 config.font = wezterm.font_with_fallback({
